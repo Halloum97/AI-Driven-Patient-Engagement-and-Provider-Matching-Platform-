@@ -1,0 +1,68 @@
+[
+  {
+    "id": "p1",
+    "name": "Dr. Maya Chen",
+    "gender": "female",
+    "locations": ["San Jose", "Telehealth-CA"],
+    "insurance": ["Aetna", "BCBS", "Cigna", "Self-Pay"],
+    "therapy_modalities": ["CBT", "Mindfulness"],
+    "accepting_new_clients": true,
+    "bio": "Focus: anxiety, stress, life transitions",
+    "tags": ["anxiety", "young-adults"]
+  },
+  {
+    "id": "p2",
+    "name": "Alex Rivera, LMFT",
+    "gender": "male",
+    "locations": ["Sunnyvale", "Telehealth-CA"],
+    "insurance": ["BCBS", "Self-Pay"],
+    "therapy_modalities": ["ACT", "CBT"],
+    "accepting_new_clients": true,
+    "bio": "Focus: couples, communication, conflict",
+    "tags": ["couples"]
+  },
+  {
+    "id": "p3",
+    "name": "Jordan Patel, LCSW",
+    "gender": "nonbinary",
+    "locations": ["Telehealth-CA"],
+    "insurance": ["Aetna", "United Healthcare", "Self-Pay"],
+    "therapy_modalities": ["ACT", "Mindfulness"],
+    "accepting_new_clients": true,
+    "bio": "Focus: trauma-informed care and burnout",
+    "tags": ["trauma", "burnout"]
+  },
+  {
+    "id": "p4",
+    "name": "Priya Nair, PsyD",
+    "gender": "female",
+    "locations": ["Mountain View", "Telehealth-CA"],
+    "insurance": ["Kaiser", "Self-Pay"],
+    "therapy_modalities": ["Psychodynamic", "CBT"],
+    "accepting_new_clients": false,
+    "bio": "Currently full waitlist; specialty in mood disorders",
+    "tags": ["mood"]
+  },
+  {
+    "id": "p5",
+    "name": "Marcus Lee, LMFT",
+    "gender": "male",
+    "locations": ["San Jose", "Telehealth-CA"],
+    "insurance": ["Cigna", "United Healthcare", "Self-Pay"],
+    "therapy_modalities": ["CBT"],
+    "accepting_new_clients": true,
+    "bio": "Short-term CBT for work stress and sleep",
+    "tags": ["stress", "sleep"]
+  },
+  {
+    "id": "p6",
+    "name": "Elena Torres, LMFT",
+    "gender": "female",
+    "locations": ["Redwood City", "Telehealth-CA"],
+    "insurance": ["BCBS", "Kaiser", "Self-Pay"],
+    "therapy_modalities": ["EFT", "CBT"],
+    "accepting_new_clients": true,
+    "bio": "Emotionally Focused Therapy for couples and families",
+    "tags": ["couples", "family"]
+  }
+]

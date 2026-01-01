@@ -1,0 +1,24 @@
+{
+  "name": "ser401_group_project",
+  "version": "1.0.0",
+  "description": "Project Description\r Overview:\r This web application integrates an AI-powered conversational agent trained on the full content of our\r mental healthcare practice’s website, including service descriptions, provider bios, and operational\r policies. The AI assistant can engage with patients in natural language to answer detailed questions\r about our offerings, intake process, insurance coverage, and therapy modalities. It also performs\r intelligent provider matching by collecting user input on clinical needs, treatment goals, preferences\r (such as provider gender or therapeutic approach), and scheduling constraints. Using this information, it\r cross-references structured provider profiles to recommend the most appropriate clinician. The system\r improves information accessibility, streamlines patient onboarding, and reduces administrative\r workload by automating both inquiry handling and provider recommendations.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bsourish/SER401_Group_Project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bsourish/SER401_Group_Project/issues"
+  },
+  "homepage": "https://github.com/bsourish/SER401_Group_Project#readme",
+  "devDependencies": {
+    "husky": "^9.1.7"
+  }
+}

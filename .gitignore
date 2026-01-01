@@ -1,0 +1,58 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors / IDE
+.vscode/
+.idea/
+*.iml
+
+# Node / JS
+**/node_modules/
+npm-debug.log*
+yarn-error.log*
+*.log
+
+# Keep lockfiles tracked (important for reproducible installs)
+!yarn.lock
+!pnpm-lock.yaml
+
+# Build artifacts
+**/dist/
+**/build/
+**/out/
+**/coverage/
+**/.next/
+**/.eslintcache
+*.map
+
+# Project-specific outputs
+widget/dist/
+widget/build/
+sandbox/wp-plugin/svt-chat/assets/
+wp-content/uploads/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Java / Gradle / Maven
+**/target/
+.gradle/
+.gradle-cache/
+**/*.class
+
+# Python
+**/__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env.py
+
+# Misc
+*.swp
+*.swo
+*.tmp
+*.zip

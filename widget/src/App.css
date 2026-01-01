@@ -1,0 +1,45 @@
+/* container panel */
+.svt-panel {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    width: 360px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* section headers / toolbars */
+.svt-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+/* scroll areas */
+.svt-scroll--tall {
+    max-height: 360px;
+    overflow: auto;
+}
+.svt-log {
+    max-height: 300px;
+    overflow: auto;
+    margin-bottom: 8px;
+}
+
+/* chat messages */
+.svt-msg { margin: 6px 0; }
+.svt-msg.is-user { text-align: right; }
+.svt-msg.is-assistant { text-align: left; }
+
+/* rows / inputs */
+.svt-row { display: flex; gap: 8px; }
+.svt-input { flex: 1; }
+
+/* consent + warnings */
+.svt-consent { font-size: 12px; color: #666; margin-top: 8px; }
+.svt-consent__label { display: flex; gap: 6px; align-items: flex-start; cursor: pointer; }
+.svt-warning { margin-top: 6px; font-size: 12px; color: #a00; }

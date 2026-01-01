@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+
+# Husky pre-commit (Git Bash)
+# Keep as a no-op until tests/lint are ready
+exit 0

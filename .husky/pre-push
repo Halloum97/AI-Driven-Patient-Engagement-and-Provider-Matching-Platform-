@@ -1,0 +1,15 @@
+#!/usr/bin/env sh
+
+# Husky pre-push (Git Bash)
+
+# Determine branch name (fallback to short SHA if detached)
+branch="$(git symbolic-ref --short HEAD 2>/dev/null || git rev-parse --short HEAD)"
+
+case "$branch" in
+  main|master)
+    echo "Direct pushes to '$branch' are blocked. Create a feature branch and open a PR."
+    exit 1
+    ;;
+esac
+
+exit 0
